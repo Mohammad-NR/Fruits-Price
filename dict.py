@@ -15,7 +15,7 @@ fruitName=input("Enter the fruit name: ")
 # else:
 #     print("Sorry, this fruit is not available.")
 
-if fruitName in fruitsPrice:
-    print(f"The price of {fruitName} Per kilo is ${fruitsPrice[fruitName]}")
+if fruitName in fruitsPrice.keys():
+    print(f"The price of {fruitName} per kilo is ${fruitsPrice[fruitName]}")
 else:
     print("Sorry, this fruit is not available.")
